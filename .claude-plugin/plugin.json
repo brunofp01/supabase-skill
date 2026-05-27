@@ -1,0 +1,11 @@
+{
+  "name": "supabase-skill",
+  "description": "Backend com Supabase: PostgreSQL migrations, RLS, auth, Edge Functions, Realtime, Storage, CLI, tipos TypeScript e integração com Next.js.",
+  "version": "1.0.0",
+  "author": {
+    "name": "brunofp01"
+  },
+  "license": "MIT",
+  "keywords": ["supabase", "postgresql", "rls", "auth", "edge-functions", "realtime", "storage", "typescript"],
+  "skills": ["./skills/supabase"]
+}

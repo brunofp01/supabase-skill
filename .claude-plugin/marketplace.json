@@ -1,0 +1,34 @@
+{
+  "name": "supabase-skill",
+  "id": "supabase-skill",
+  "owner": {
+    "name": "brunofp01"
+  },
+  "metadata": {
+    "description": "Backend com Supabase: PostgreSQL migrations, RLS, auth, Edge Functions, Realtime, Storage, CLI, tipos TypeScript e integração com Next.js.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "supabase-skill",
+      "source": "./",
+      "description": "Backend com Supabase: schema e migrations, RLS policies, autenticação (OAuth, magic link, JWT), Edge Functions Deno, Realtime, Storage, CLI e tipos TypeScript com Next.js.",
+      "version": "1.0.0",
+      "author": {
+        "name": "brunofp01"
+      },
+      "keywords": [
+        "supabase",
+        "postgresql",
+        "rls",
+        "auth",
+        "edge-functions",
+        "realtime",
+        "storage",
+        "typescript",
+        "next.js"
+      ],
+      "category": "workflow"
+    }
+  ]
+}
